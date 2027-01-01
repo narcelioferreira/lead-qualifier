@@ -8,7 +8,7 @@ name: lead-qualifier
 services:
   postgres:
     # Tag legível + digest imutável: uma tag republicada não troca a imagem (ASI04 / AST02).
-    image: pgvector/pgvector:0.8.7-pg16@sha256:7b822b0aac60967beb1ea5e576b8602c94c300a157d187f385ae3e0da199b90a
+    image: pgvector/pgvector:1.0.0-pg16@sha256:e6d8e5e37ceb25639628e11ca011b90ff6f2b7beb9c2698b2575f3b0038a4c30
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-lead}
       POSTGRES_DB: ${POSTGRES_DB:-lead_qualifier}
